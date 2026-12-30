@@ -2,7 +2,7 @@
 
 **M.Sc. Bioinformatics graduate | Computational Biology | Chennai, India**
 
-I have academic research experience in gene expression analysis, protein–protein interaction networks, homology modelling and molecular docking. I am looking for a **Project Assistant** position in computational biology research.
+I have academic research experience in gene expression analysis, protein–protein interaction networks, homology modelling and molecular docking. I am open to roles in **bioinformatics, computational biology research and data analysis**.
 
 ## 🧬 Skills
 
